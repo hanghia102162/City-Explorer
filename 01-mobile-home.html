@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxury Home</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="bg-[#F4F6F3] text-[#1F2933] font-[Inter]">
+    <!-- HEADER -->
+    <header
+      class="flex justify-between items-center px-6 py-5 border-b border-[#E5E7EB] bg-white"
+    >
+      <h1
+        class="flex items-center gap-2 text-2xl font-[Playfair Display] text-[#2F3E34] tracking-wide"
+      >
+        <i data-lucide="compass" class="w-6 h-6 text-[#C2A878]"></i>
+        City Explorer
+      </h1>
+
+      <button
+        class="flex items-center gap-2 border border-[#2F3E34] text-[#2F3E34] px-4 py-2 rounded-full text-sm hover:bg-[#2F3E34] hover:text-white transition"
+      >
+        <i data-lucide="search" class="w-4 h-4"></i>
+        Search
+      </button>
+    </header>
+
+    <!-- MAIN -->
+    <main class="p-6 space-y-8">
+      <!-- HERO -->
+      <section
+        class="bg-white p-6 rounded-2xl border border-[#E5E7EB] shadow-sm"
+      >
+        <h2
+          class="text-3xl font-[Playfair Display] text-[#2F3E34] mb-2 flex items-center gap-2"
+        >
+          <i data-lucide="sun" class="w-6 h-6 text-[#C2A878]"></i>
+          Welcome Back
+        </h2>
+        <p class="text-[#6B7280]">Plan your next weekend in one tap.</p>
+      </section>
+
+      <!-- PLACES -->
+      <section>
+        <h2
+          class="text-lg font-semibold text-[#2F3E34] mb-5 tracking-wide flex items-center gap-2"
+        >
+          <i data-lucide="map-pin" class="w-5 h-5 text-[#C2A878]"></i>
+          Popular Places
+        </h2>
+
+        <!-- CARD -->
+        <article
+          class="bg-white p-5 rounded-2xl border border-[#E5E7EB] mb-4 hover:shadow-md transition"
+        >
+          <div class="flex items-center gap-2 mb-1">
+            <i data-lucide="store" class="w-4 h-4 text-[#C2A878]"></i>
+            <h3 class="text-xl font-[Playfair Display] text-[#2F3E34]">
+              Old Town Market
+            </h3>
+          </div>
+
+          <p class="text-[#6B7280] text-sm mb-4 flex items-center gap-1">
+            <i data-lucide="utensils" class="w-4 h-4"></i>
+            Food and crafts
+          </p>
+
+          <button
+            class="flex items-center gap-1 bg-[#C2A878] text-white px-4 py-2 rounded-full text-sm hover:bg-[#a88f65] transition"
+          >
+            <i data-lucide="arrow-right"></i>
+            View
+          </button>
+        </article>
+
+        <article
+          class="bg-white p-5 rounded-2xl border border-[#E5E7EB] mb-4 hover:shadow-md transition"
+        >
+          <div class="flex items-center gap-2 mb-1">
+            <i data-lucide="tree-pine" class="w-4 h-4 text-[#C2A878]"></i>
+            <h3 class="text-xl font-[Playfair Display] text-[#2F3E34]">
+              River Walk
+            </h3>
+          </div>
+
+          <p class="text-[#6B7280] text-sm mb-4 flex items-center gap-1">
+            <i data-lucide="sunrise" class="w-4 h-4"></i>
+            Morning trail
+          </p>
+
+          <button
+            class="flex items-center gap-1 bg-[#C2A878] text-white px-4 py-2 rounded-full text-sm hover:bg-[#a88f65] transition"
+          >
+            <i data-lucide="arrow-right"></i>
+            View
+          </button>
+        </article>
+
+        <article
+          class="bg-white p-5 rounded-2xl border border-[#E5E7EB] hover:shadow-md transition"
+        >
+          <div class="flex items-center gap-2 mb-1">
+            <i data-lucide="palette" class="w-4 h-4 text-[#C2A878]"></i>
+            <h3 class="text-xl font-[Playfair Display] text-[#2F3E34]">
+              Art Street
+            </h3>
+          </div>
+
+          <p class="text-[#6B7280] text-sm mb-4 flex items-center gap-1">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            Weekend events
+          </p>
+
+          <button
+            class="flex items-center gap-1 bg-[#C2A878] text-white px-4 py-2 rounded-full text-sm hover:bg-[#a88f65] transition"
+          >
+            <i data-lucide="arrow-right"></i>
+            View
+          </button>
+        </article>
+      </section>
+    </main>
+
+    <!-- NAV -->
+    <nav
+      class="fixed bottom-0 left-0 w-full bg-white border-t border-[#E5E7EB] flex justify-around py-3 text-sm text-[#6B7280]"
+    >
+      <a href="#" class="flex flex-col items-center gap-1 hover:text-[#2F3E34]">
+        <i data-lucide="home" class="w-4 h-4"></i>
+        Home
+      </a>
+
+      <a href="#" class="flex flex-col items-center gap-1 hover:text-[#2F3E34]">
+        <i data-lucide="map" class="w-4 h-4"></i>
+        Map
+      </a>
+
+      <a href="#" class="flex flex-col items-center gap-1 hover:text-[#2F3E34]">
+        <i data-lucide="bookmark" class="w-4 h-4"></i>
+        Saved
+      </a>
+
+      <a href="#" class="flex flex-col items-center gap-1 hover:text-[#2F3E34]">
+        <i data-lucide="user" class="w-4 h-4"></i>
+        Profile
+      </a>
+    </nav>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
